@@ -1511,7 +1511,7 @@
   - vol1-10 / 주요 단어
 - 상태: draft
 
-### depositan | /deˈpositan/
+### depositan | /depoˈsitan/
 - 품사: 동사
 - 뜻:
   1. 예금하다
@@ -3287,7 +3287,7 @@
   - vol3-17 / 응용 대화 1
 - 상태: draft
 
-### dolieron | /doljeˈɾon/
+### dolieron | /doˈljeɾon/
 - 품사: 동사
 - 뜻:
   1. 아팠다

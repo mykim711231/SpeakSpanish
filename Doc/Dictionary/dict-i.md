@@ -144,7 +144,7 @@
   - vol4-13 / 응용 대화 1
 - 상태: draft
 
-### imagino | /iˈmaxino/
+### imagino | /imaˈxino/
 - 품사: 동사
 - 뜻:
   1. 상상한다, 짐작한다
@@ -238,7 +238,7 @@
   - vol7-14 / 묶음 단어 2
 - 상태: draft
 
-### importaría | /impoɾˈtaɾia/
+### importaría | /impoɾtaˈɾia/
 - 품사: 동사
 - 뜻:
   1. 중요하다, 마음에 걸리다
@@ -420,7 +420,7 @@
   - vol8-18 / 묶음 단어 1
 - 상태: draft
 
-### incluirá | /iŋkluˈiɾa/
+### incluirá | /iŋkluiˈɾa/
 - 품사: 동사
 - 뜻:
   1. 포함할 것이다, 넣을 것이다
@@ -566,7 +566,7 @@
   - vol6-18 / 묶음 단어 1
 - 상태: draft
 
-### indica | /indiˈka/
+### indica | /inˈdika/
 - 품사: 동사
 - 뜻:
   1. 나타내다, 알려 주다
@@ -847,7 +847,7 @@
   - vol8-01 / 묶음 단어 1
 - 상태: draft
 
-### iniciativa | /inisiˈaˈtiβa/
+### iniciativa | /inisjaˈtiβa/
 - 품사: 명사
 - 뜻:
   1. 주도권, 계획
@@ -855,7 +855,7 @@
   - vol6-13 / 묶음 단어 1
 - 상태: draft
 
-### iniciativas | /iniˈsjatiβas/
+### iniciativas | /inisjaˈtiβas/
 - 품사: 명사
 - 뜻:
   1. 사업, 계획
@@ -893,7 +893,7 @@
   - vol2-04 / 묶음 단어 1
 - 상태: draft
 
-### innecesarios | /inneˈsesaɾjos/
+### innecesarios | /ineseˈsaɾjos/
 - 품사: 형용사
 - 뜻:
   1. 불필요한
@@ -1301,7 +1301,7 @@
   - vol7-09 / 응용 대화 1
 - 상태: draft
 
-### invitarle | /imbitaɾˈle/
+### invitarle | /imbiˈtaɾle/
 - 품사: 동사
 - 뜻:
   1. 그를 초대하다, 권하다

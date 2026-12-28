@@ -683,7 +683,7 @@
   - vol3-15 / 묶음 단어 2
 - 상태: draft
 
-### cantidad | /kanˈtiðað/
+### cantidad | /kantiˈðað/
 - 품사: 명사
 - 뜻:
   1. 수량
@@ -4335,7 +4335,7 @@
   - vol5-08 / 묶음 단어 1
 - 상태: draft
 
-### consolido | /konsoliˈðo/
+### consolido | /konsoˈliðo/
 - 품사: 동사
 - 뜻:
   1. 공고히 하다

@@ -364,7 +364,7 @@
   - vol5-18 / 기본 대화 1
 - 상태: draft
 
-### felicitar | /feliˈsitaɾ/
+### felicitar | /felisiˈtaɾ/
 - 품사: 동사
 - 뜻:
   1. 축하하다, 칭찬하다

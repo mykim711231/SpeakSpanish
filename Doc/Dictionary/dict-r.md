@@ -240,7 +240,7 @@
   - vol8-20 / 응용 대화 1
 - 상태: draft
 
-### realiza | /realiˈsa/
+### realiza | /reaˈlisa/
 - 품사: 동사
 - 뜻:
   1. 수행하다
@@ -659,7 +659,7 @@
   - vol7-18 / 묶음 단어 1
 - 상태: draft
 
-### reconocer | /rekoˈnoseɾ/
+### reconocer | /rekonoˈseɾ/
 - 품사: 동사
 - 뜻:
   1. 인정하다
@@ -1787,7 +1787,7 @@
   - vol6-16 / 응용 대화 1
 - 상태: draft
 
-### representa | /repɾesenˈta/
+### representa | /repɾeˈsenta/
 - 품사: 동사
 - 뜻:
   1. 대표하다
@@ -1853,7 +1853,7 @@
   - vol8-15 / 응용 대화 1
 - 상태: draft
 
-### requisito | /rekisiˈto/
+### requisito | /rekiˈsito/
 - 품사: 명사
 - 뜻:
   1. 요건
@@ -1882,7 +1882,7 @@
   - vol6-14 / 묶음 단어 2
 - 상태: draft
 
-### rescisión | /resˈsisjon/
+### rescisión | /resiˈsjon/
 - 품사: 명사
 - 뜻:
   1. 해지, 계약 해제

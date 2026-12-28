@@ -2117,7 +2117,7 @@
   - vol6-01 / 묶음 단어 2
 - 상태: draft
 
-### equilibrio | /ekiliˈβɾjo/
+### equilibrio | /ekiˈliβɾjo/
 - 품사: 명사
 - 뜻:
   1. 균형
@@ -3533,7 +3533,7 @@
   - vol7-18 / 응용 대화 1
 - 상태: draft
 
-### estrategia | /estɾateˈxia/
+### estrategia | /estɾaˈtexja/
 - 품사: 명사
 - 뜻:
   1. 전략
@@ -3898,7 +3898,7 @@
   - vol7-17 / 묶음 단어 1
 - 상태: draft
 
-### exención | /ekˈsensjon/
+### exención | /eksenˈsjon/
 - 품사: 명사
 - 뜻:
   1. 면제

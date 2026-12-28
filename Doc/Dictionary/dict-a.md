@@ -558,7 +558,7 @@
   - vol6-19 / 기본 대화 1
 - 상태: draft
 
-### aceptan | /asepˈtan/
+### aceptan | /aˈseptan/
 - 품사: 동사
 - 뜻:
   1. 받아들이다
@@ -605,7 +605,7 @@
   - vol8-17 / 묶음 단어 1
 - 상태: draft
 
-### acepto | /asepˈto/
+### acepto | /aˈsepto/
 - 품사: 동사
 - 뜻:
   1. 받아들인다
@@ -2358,7 +2358,7 @@
   - vol2-18 / 묶음 단어 2
 - 상태: draft
 
-### alquiler | /alˈkileɾ/
+### alquiler | /alkiˈleɾ/
 - 품사: 명사
 - 뜻:
   1. 대여

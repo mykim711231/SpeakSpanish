@@ -810,7 +810,7 @@
   - vol7-19 / 기본 대화 1
 - 상태: draft
 
-### participación | /paɾtisiˈpasjon/
+### participación | /paɾtisipaˈsjon/
 - 품사: 명사
 - 뜻:
   1. 지분, 참여
@@ -3388,7 +3388,7 @@
   - vol7-15 / 응용 대화 1
 - 상태: draft
 
-### preocupa | /pɾeˈokupa/
+### preocupa | /pɾeoˈkupa/
 - 품사: 동사
 - 뜻:
   1. 걱정하다
@@ -3420,7 +3420,7 @@
   - vol6-03 / 응용 대화 1
 - 상태: draft
 
-### preocupe | /pɾeˈokupe/
+### preocupe | /pɾeoˈkupe/
 - 품사: 동사
 - 뜻:
   1. 걱정시키다
@@ -4529,7 +4529,7 @@
   - vol6-19 / 묶음 단어 1
 - 상태: draft
 
-### proveedor | /pɾoβeˈeðoɾ/
+### proveedor | /pɾoβeeˈðoɾ/
 - 품사: 명사
 - 뜻:
   1. 공급업체
